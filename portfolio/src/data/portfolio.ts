@@ -6,7 +6,7 @@ export const profile = {
   email: 'nithyartgowd65@gmail.com',
   college: 'Dr. ACS College of Engineering',
   degree: 'Computer Science and Engineering',
-  cgpa: '8.95',
+  cgpa: '8.76',
   summary:
     'I am a Computer Science and Engineering student interested in software development and learning new technologies. I have experience building frontend web projects and have basic knowledge of Java, JavaScript, React, HTML, CSS, and GitHub. I enjoy developing practical projects and improving my technical skills.',
   githubUrl: '#', // TODO: replace with your GitHub profile URL
@@ -113,5 +113,5 @@ export const projects: Project[] = [
 export const education = {
   institution: 'Dr. ACS College of Engineering',
   degree: 'B.E. — Computer Science and Engineering',
-  cgpa: '8.95',
+  cgpa: '8.76',
 }
